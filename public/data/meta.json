@@ -3,17 +3,17 @@
  "seasonType": "Regular Season",
  "source": "local",
  "fetchedFrom": "stats",
- "lastUpdated": "2026-12-15T03:12:11Z",
+ "lastUpdated": "2026-12-15T06:46:54Z",
  "stale": {
   "skills": false,
   "advanced": false,
   "rosters": false
  },
- "previousLastUpdated": "2026-12-14T18:46:52Z",
+ "previousLastUpdated": "2026-12-15T03:12:11Z",
  "counts": {
   "players": 450,
   "teams": 30,
-  "smallSample": 102
+  "smallSample": 101
  },
  "config": {
   "$comment": "Every number that shapes a rating lives here. Edit, then run `npm run compute` (or wait for the next scheduled update). Weights inside a group are relative; group weights must add up to 1.",
