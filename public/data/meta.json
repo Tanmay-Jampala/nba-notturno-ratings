@@ -1,19 +1,19 @@
 {
  "season": "2026-27",
  "seasonType": "Regular Season",
- "source": "cdn",
- "fetchedFrom": "cdn",
- "lastUpdated": "2026-12-17T05:43:01Z",
+ "source": "local",
+ "fetchedFrom": "stats",
+ "lastUpdated": "2026-12-17T06:46:54Z",
  "stale": {
-  "skills": true,
-  "advanced": true,
-  "rosters": true
+  "skills": false,
+  "advanced": false,
+  "rosters": false
  },
- "previousLastUpdated": "2026-12-17T03:46:53Z",
+ "previousLastUpdated": "2026-12-17T05:43:01Z",
  "counts": {
   "players": 450,
   "teams": 30,
-  "smallSample": 99
+  "smallSample": 100
  },
  "config": {
   "$comment": "Every number that shapes a rating lives here. Edit, then run `npm run compute` (or wait for the next scheduled update). Weights inside a group are relative; group weights must add up to 1.",
