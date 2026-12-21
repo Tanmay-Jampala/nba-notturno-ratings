@@ -3,13 +3,13 @@
  "seasonType": "Regular Season",
  "source": "cdn",
  "fetchedFrom": "cdn",
- "lastUpdated": "2026-12-21T15:03:11Z",
+ "lastUpdated": "2026-12-21T22:43:11Z",
  "stale": {
   "skills": true,
   "advanced": true,
   "rosters": true
  },
- "previousLastUpdated": "2026-12-21T05:15:09Z",
+ "previousLastUpdated": "2026-12-21T15:03:11Z",
  "counts": {
   "players": 450,
   "teams": 30,
